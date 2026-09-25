@@ -1,28 +1,29 @@
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function () {
+
+    navLinks.classList.toggle("active");
+
+});
+
+
 // ================================
-// MOBILE NAVBAR CLOSE
+// CLOSE MOBILE MENU AFTER CLICK
 // ================================
 
-const navLinks = document.querySelectorAll(".nav-link");
+const navItems = document.querySelectorAll("#navLinks a");
 
-const navbarMenu = document.getElementById("navbarMenu");
-
-navLinks.forEach(function (link) {
+navItems.forEach(function (link) {
 
     link.addEventListener("click", function () {
 
-        if (navbarMenu.classList.contains("show")) {
-
-            const navbarButton =
-                document.querySelector(".navbar-toggler");
-
-            navbarButton.click();
-
-        }
+        navLinks.classList.remove("active");
 
     });
 
 });
-
 
 
 // ================================
